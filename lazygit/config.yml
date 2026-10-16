@@ -10,4 +10,9 @@ gui:
     rate: 80
 git:
   overrideGpg: true
+customCommands:
+  - key: X
+    description: cherry-pick with message
+    context: commits,subCommits
+    command: git cherry-pick -x {{.SelectedCommitRange.From}}^..{{.SelectedCommitRange.To}}
 
