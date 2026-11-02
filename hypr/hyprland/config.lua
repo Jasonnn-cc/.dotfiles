@@ -13,8 +13,6 @@ hl.config({
 		resize_on_border = true,
 	},
 	decoration = {
-		rounding = 0,
-		rounding_power = 0,
 		blur = { enabled = false },
 	},
 	dwindle = {
